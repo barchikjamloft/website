@@ -403,12 +403,15 @@ h3 {
 .photo-carousel {
   position: relative;
   display: grid;
+  width: min(100%, 1480px);
+  margin-inline: auto;
   gap: 18px;
 }
 
 .photo-carousel__track {
   position: relative;
   display: grid;
+  justify-items: center;
   min-height: min(78vh, 780px);
 }
 
