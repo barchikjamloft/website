@@ -19,7 +19,7 @@
 
 ## Ссылки
 
-- Telegram: [Ссылка на Telegram канал Барчика](https://t.me/barchikjamloft).
+- Telegram: [Ссылка на Telegram канал Барчика](https://telegram.me/barchikjamloft).
 - Instagram: [Ссылка на Instagram Барчика](https://instagram.com/barchikjamloft).
 - VK: [Ссылка на VK группу Барчика](https://vk.com/barchikjamloft).
 - YouTube: [Ссылка на YouTube канал Барчика](https://www.youtube.com/@barchikjamloft).
